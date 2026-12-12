@@ -1,0 +1,88 @@
+{
+    "experiment": "baseline",
+    "description": "Reference architecture",
+    "model_config": {
+        "vocab_size": 77,
+        "d_model": 64,
+        "num_heads": 4,
+        "num_layers": 2,
+        "block_size": 96,
+        "dropout": 0.1
+    },
+    "training_config": {
+        "seed": 123,
+        "block_size": 96,
+        "batch_size": 16,
+        "dropout": 0.1,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.01,
+        "max_steps": 750,
+        "eval_interval": 150,
+        "eval_iters": 16,
+        "gradient_clip": 1.0,
+        "cpu_threads": 2,
+        "generation_tokens": 120,
+        "generation_temperature": 0.8,
+        "generation_top_k": 10,
+        "d_model": 64,
+        "num_heads": 4,
+        "num_layers": 2
+    },
+    "parameter_count": 111168,
+    "total_training_seconds": 85.6385820999858,
+    "training_sequences_processed": 1152000,
+    "effective_training_characters_per_second": 13451.880819967371,
+    "best_checkpoint_step": 750,
+    "best_validation_loss": 2.5008600503206253,
+    "best_validation_perplexity": 12.192976025445843,
+    "records": [
+        {
+            "step": 1,
+            "train_loss": 4.286901414394379,
+            "validation_loss": 4.284661531448364,
+            "validation_perplexity": 72.57797719916067,
+            "elapsed_seconds": 1.2052832000190392,
+            "gradient_norm": 2.340606212615967
+        },
+        {
+            "step": 150,
+            "train_loss": 2.869323283433914,
+            "validation_loss": 2.89418163895607,
+            "validation_perplexity": 18.068708661883132,
+            "elapsed_seconds": 15.177750100032426,
+            "gradient_norm": 0.6508225202560425
+        },
+        {
+            "step": 300,
+            "train_loss": 2.6510566622018814,
+            "validation_loss": 2.670320689678192,
+            "validation_perplexity": 14.444600684472519,
+            "elapsed_seconds": 36.00608800002374,
+            "gradient_norm": 0.7467231750488281
+        },
+        {
+            "step": 450,
+            "train_loss": 2.5721870064735413,
+            "validation_loss": 2.5888917297124863,
+            "validation_perplexity": 13.31500679659809,
+            "elapsed_seconds": 50.79870690003736,
+            "gradient_norm": 0.779812216758728
+        },
+        {
+            "step": 600,
+            "train_loss": 2.519018143415451,
+            "validation_loss": 2.531763106584549,
+            "validation_perplexity": 12.575658829037305,
+            "elapsed_seconds": 64.9706550000119,
+            "gradient_norm": 0.6822974681854248
+        },
+        {
+            "step": 750,
+            "train_loss": 2.485893115401268,
+            "validation_loss": 2.5008600503206253,
+            "validation_perplexity": 12.192976025445843,
+            "elapsed_seconds": 85.62195030000294,
+            "gradient_norm": 0.8798604011535645
+        }
+    ]
+}

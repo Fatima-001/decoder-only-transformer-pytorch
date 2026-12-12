@@ -1,0 +1,55 @@
+{
+    "model": "WikiText-2 B2 Transformer",
+    "checkpoint": "D:\\AI-Projects\\transformer-pytorch-implementation\\checkpoints\\wikitext2_extended_5000\\wikitext2_B2_extended_5000_best.pt",
+    "checkpoint_step": 5000,
+    "model_config": {
+        "vocab_size": 1014,
+        "d_model": 96,
+        "num_heads": 4,
+        "num_layers": 2,
+        "block_size": 96,
+        "dropout": 0.1
+    },
+    "checkpoint_validation_loss": 1.9477543011307716,
+    "evaluation": {
+        "method": "Fixed-seed random-window evaluation",
+        "batches": 128,
+        "batch_size": 16,
+        "test_split_used_for_training": false,
+        "unknown_target_policy": "Ignore [UNK] targets in cross-entropy because the unknown token was absent from training data. Report their count separately."
+    },
+    "validation_results": {
+        "split": "validation",
+        "evaluation_method": "128 fixed-seed random batches sampled from the official dataset split.",
+        "batches": 128,
+        "batch_size": 16,
+        "context_length": 96,
+        "sampled_prediction_positions": 196608,
+        "valid_prediction_targets": 196582,
+        "unknown_target_positions": 26,
+        "unknown_context_positions": 25,
+        "mean_cross_entropy": 1.9379440363348692,
+        "perplexity": 6.944458728686446,
+        "evaluation_seconds": 6.6256219999995665
+    },
+    "test_results": {
+        "split": "test",
+        "evaluation_method": "128 fixed-seed random batches sampled from the official dataset split.",
+        "batches": 128,
+        "batch_size": 16,
+        "context_length": 96,
+        "sampled_prediction_positions": 196608,
+        "valid_prediction_targets": 196592,
+        "unknown_target_positions": 16,
+        "unknown_context_positions": 16,
+        "mean_cross_entropy": 1.9509152697810535,
+        "perplexity": 7.035123670862437,
+        "evaluation_seconds": 6.734088299999712
+    },
+    "limitations": [
+        "Evaluation uses random sampled windows, not every character.",
+        "Unknown target tokens are excluded from cross-entropy.",
+        "Unknown context tokens are counted and reported.",
+        "This evaluates next-character prediction, not semantic understanding."
+    ]
+}

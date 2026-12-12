@@ -1,0 +1,135 @@
+{
+    "model": "MiniGPT B2",
+    "checkpoint": "D:\\AI-Projects\\transformer-pytorch-implementation\\checkpoints\\extended_model_5000\\B2_large_embedding_best.pt",
+    "checkpoint_step": 5000,
+    "checkpoint_validation_loss": 1.8243501633405685,
+    "model_config": {
+        "vocab_size": 77,
+        "d_model": 96,
+        "num_heads": 4,
+        "num_layers": 2,
+        "block_size": 96,
+        "dropout": 0.1
+    },
+    "generation_settings": {
+        "temperature": 0.6,
+        "top_k": 10,
+        "max_new_tokens": 100,
+        "seed": 1234
+    },
+    "next_character_evaluation": {
+        "evaluation_type": "Exploratory out-of-domain next-character prediction",
+        "dataset_description": "Eight original, manually written modern-English passages. They are separate from the Hamlet training and validation files. This is not a standardized benchmark.",
+        "passage_count": 8,
+        "predicted_characters": 656,
+        "unknown_characters": 0,
+        "mean_cross_entropy": 2.2126011266940977,
+        "perplexity": 9.139458390871981,
+        "passages": [
+            {
+                "passage_number": 1,
+                "input_characters": 82,
+                "predicted_characters": 81,
+                "mean_cross_entropy": 2.0741511215398343,
+                "text": "Every morning, students walk to school and talk about the lessons they will study."
+            },
+            {
+                "passage_number": 2,
+                "input_characters": 85,
+                "predicted_characters": 84,
+                "mean_cross_entropy": 2.3642510913667225,
+                "text": "A computer program receives information, processes the input, and produces an output."
+            },
+            {
+                "passage_number": 3,
+                "input_characters": 79,
+                "predicted_characters": 78,
+                "mean_cross_entropy": 2.125562227689303,
+                "text": "Water changes into vapor when it is heated, then it can form clouds in the sky."
+            },
+            {
+                "passage_number": 4,
+                "input_characters": 90,
+                "predicted_characters": 89,
+                "mean_cross_entropy": 2.2063428900215065,
+                "text": "Learning a new subject takes time, patience, practice, and a willingness to ask questions."
+            },
+            {
+                "passage_number": 5,
+                "input_characters": 84,
+                "predicted_characters": 83,
+                "mean_cross_entropy": 2.1378909191453315,
+                "text": "The library is quiet, and people read books or use computers to complete their work."
+            },
+            {
+                "passage_number": 6,
+                "input_characters": 79,
+                "predicted_characters": 78,
+                "mean_cross_entropy": 2.401082748021835,
+                "text": "A small team designed a machine that can sort objects by their shape and color."
+            },
+            {
+                "passage_number": 7,
+                "input_characters": 88,
+                "predicted_characters": 87,
+                "mean_cross_entropy": 2.290113251784752,
+                "text": "Good communication helps people share ideas, solve problems, and understand one another."
+            },
+            {
+                "passage_number": 8,
+                "input_characters": 77,
+                "predicted_characters": 76,
+                "mean_cross_entropy": 2.0886234484220805,
+                "text": "The train arrived at the station while passengers waited beside the platform."
+            }
+        ]
+    },
+    "generation_evaluation": [
+        {
+            "prompt": "Machine learning helps computers find patterns in information.",
+            "generated_text": "Machine learning helps computers find patterns in information.\n\nHAMLET  The seeen so me the may is and to so that me the\nThat not the brown we the shall in the hi",
+            "continuation": "\n\nHAMLET  The seeen so me the may is and to so that me the\nThat not the brown we the shall in the hi",
+            "temperature": 0.6,
+            "top_k": 10,
+            "generation_seed": 1234
+        },
+        {
+            "prompt": "Hello, how are you today? I hope your day is going well.",
+            "generated_text": "Hello, how are you today? I hope your day is going well.\n\nHAMLET  Then mad I me thus we sentater,\nI speeak of the he her the heard the and of the will and t",
+            "continuation": "\n\nHAMLET  Then mad I me thus we sentater,\nI speeak of the he her the heard the and of the will and t",
+            "temperature": 0.6,
+            "top_k": 10,
+            "generation_seed": 1234
+        },
+        {
+            "prompt": "An algorithm is a sequence of steps used to solve a problem.",
+            "generated_text": "An algorithm is a sequence of steps used to solve a problem.\n\nHAMLET  Then more so me the may lord.\n\n\nGHAMLET  The shall the sand with nother,\nMast the of the m",
+            "continuation": "\n\nHAMLET  Then more so me the may lord.\n\n\nGHAMLET  The shall the sand with nother,\nMast the of the m",
+            "temperature": 0.6,
+            "top_k": 10,
+            "generation_seed": 1234
+        },
+        {
+            "prompt": "Climate change affects weather, oceans, forests, and cities.",
+            "generated_text": "Climate change affects weather, oceans, forests, and cities.\n\nHAMLET  Then more so in the may mand then so the of the he her sand with not\nIf a madn the of the ",
+            "continuation": "\n\nHAMLET  Then more so in the may mand then so the of the he her sand with not\nIf a madn the of the ",
+            "temperature": 0.6,
+            "top_k": 10,
+            "generation_seed": 1234
+        },
+        {
+            "prompt": "Students use computers to learn new skills and explore ideas.",
+            "generated_text": "Students use computers to learn new skills and explore ideas.\n\nHAMLET  Then more so me the may mearte,\nWhat is to see he but a and the all beard the onglaing thi",
+            "continuation": "\n\nHAMLET  Then more so me the may mearte,\nWhat is to see he but a and the all beard the onglaing thi",
+            "temperature": 0.6,
+            "top_k": 10,
+            "generation_seed": 1234
+        }
+    ],
+    "limitations": [
+        "This evaluation uses a small manually written corpus.",
+        "It is not a standardized language-model benchmark.",
+        "The model was trained on Hamlet, not general-purpose text.",
+        "Text generation does not test factual question answering."
+    ]
+}

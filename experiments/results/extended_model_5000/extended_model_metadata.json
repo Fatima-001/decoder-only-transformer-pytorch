@@ -1,0 +1,40 @@
+{
+    "experiment": "B2_large_embedding",
+    "training_steps": 5000,
+    "random_seed": 42,
+    "model_config": {
+        "vocab_size": 77,
+        "d_model": 96,
+        "num_heads": 4,
+        "num_layers": 2,
+        "block_size": 96,
+        "dropout": 0.1
+    },
+    "training_config": {
+        "seed": 42,
+        "block_size": 96,
+        "batch_size": 16,
+        "dropout": 0.1,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.01,
+        "max_steps": 5000,
+        "eval_interval": 500,
+        "eval_iters": 16,
+        "gradient_clip": 1.0,
+        "cpu_threads": 2,
+        "generation_tokens": 120,
+        "generation_temperature": 0.8,
+        "generation_top_k": 10,
+        "d_model": 96,
+        "num_heads": 4,
+        "num_layers": 2
+    },
+    "parameter_count": 240480,
+    "best_checkpoint_step": 5000,
+    "best_validation_loss": 1.8243501633405685,
+    "best_validation_perplexity": 6.198765524908836,
+    "training_seconds": 961.4326402000152,
+    "script_elapsed_seconds": 966.552121900022,
+    "checkpoint": "D:\\AI-Projects\\transformer-pytorch-implementation\\checkpoints\\extended_model_5000\\B2_large_embedding_best.pt",
+    "purpose": "Investigate whether extending training improves validation performance and generated text quality."
+}

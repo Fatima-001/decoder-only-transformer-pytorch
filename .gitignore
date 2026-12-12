@@ -1,0 +1,55 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Model checkpoints and generated tensors
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Datasets and processed data (keep preparation code and README files)
+data/hamlet.txt
+data/processed/
+data/wikitext2/downloads/
+data/wikitext2/source/
+data/wikitext2/processed/
+data/wikitext2_bpe/processed/
+*.parquet
+*.arrow
+
+# Generated local outputs / temporary files
+outputs/
+pip-cache/
+temp/
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Unnecessary local files
+/0.8.5
+/1.13.3
+/2.5.1
+/4.13.0
+/77.0.3
+/torch)
+/datamkdir/
+/modelsmkdir/
+/outputsmkdir/
+/testsmkdir/
+/trainingmkdir/
+/pip-cachemkdir/
+/transformer_project_finish_pack/

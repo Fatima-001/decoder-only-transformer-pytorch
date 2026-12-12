@@ -1,0 +1,88 @@
+{
+    "experiment": "C2_deep",
+    "description": "Three Transformer blocks",
+    "model_config": {
+        "vocab_size": 77,
+        "d_model": 64,
+        "num_heads": 4,
+        "num_layers": 3,
+        "block_size": 96,
+        "dropout": 0.1
+    },
+    "training_config": {
+        "seed": 42,
+        "block_size": 96,
+        "batch_size": 16,
+        "dropout": 0.1,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.01,
+        "max_steps": 750,
+        "eval_interval": 150,
+        "eval_iters": 16,
+        "gradient_clip": 1.0,
+        "cpu_threads": 2,
+        "generation_tokens": 120,
+        "generation_temperature": 0.8,
+        "generation_top_k": 10,
+        "d_model": 64,
+        "num_heads": 4,
+        "num_layers": 3
+    },
+    "parameter_count": 161152,
+    "total_training_seconds": 135.01147600001423,
+    "training_sequences_processed": 1152000,
+    "effective_training_characters_per_second": 8532.607998448062,
+    "best_checkpoint_step": 750,
+    "best_validation_loss": 2.491787150502205,
+    "best_validation_perplexity": 12.082850708896627,
+    "records": [
+        {
+            "step": 1,
+            "train_loss": 4.221576482057571,
+            "validation_loss": 4.225127011537552,
+            "validation_perplexity": 68.3831884509129,
+            "elapsed_seconds": 1.143530400004238,
+            "gradient_norm": 3.0146262645721436
+        },
+        {
+            "step": 150,
+            "train_loss": 2.854432448744774,
+            "validation_loss": 2.8702652901411057,
+            "validation_perplexity": 17.641697747575734,
+            "elapsed_seconds": 29.269339499995112,
+            "gradient_norm": 0.6754195094108582
+        },
+        {
+            "step": 300,
+            "train_loss": 2.6409886479377747,
+            "validation_loss": 2.671801120042801,
+            "validation_perplexity": 14.466000746672908,
+            "elapsed_seconds": 55.89523659995757,
+            "gradient_norm": 1.0997085571289062
+        },
+        {
+            "step": 450,
+            "train_loss": 2.5412216186523438,
+            "validation_loss": 2.5772804766893387,
+            "validation_perplexity": 13.161296992333686,
+            "elapsed_seconds": 85.766751499963,
+            "gradient_norm": 0.659918487071991
+        },
+        {
+            "step": 600,
+            "train_loss": 2.491091251373291,
+            "validation_loss": 2.5296935439109802,
+            "validation_perplexity": 12.549659627697254,
+            "elapsed_seconds": 108.53730500000529,
+            "gradient_norm": 0.9225249290466309
+        },
+        {
+            "step": 750,
+            "train_loss": 2.4522817134857178,
+            "validation_loss": 2.491787150502205,
+            "validation_perplexity": 12.082850708896627,
+            "elapsed_seconds": 134.99301119998563,
+            "gradient_norm": 1.0377103090286255
+        }
+    ]
+}

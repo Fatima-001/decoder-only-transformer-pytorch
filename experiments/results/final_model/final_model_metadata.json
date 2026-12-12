@@ -1,0 +1,49 @@
+{
+    "project": "MiniGPT Studio",
+    "training_stage": "Final selected architecture",
+    "selected_experiment": "B2_large_embedding",
+    "selection_basis": "Lowest mean validation loss across three random seeds in the seven-configuration architecture screening.",
+    "model_config": {
+        "vocab_size": 77,
+        "d_model": 96,
+        "num_heads": 4,
+        "num_layers": 2,
+        "block_size": 96,
+        "dropout": 0.1
+    },
+    "training_config": {
+        "seed": 42,
+        "block_size": 96,
+        "batch_size": 16,
+        "dropout": 0.1,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.01,
+        "max_steps": 1500,
+        "eval_interval": 150,
+        "eval_iters": 16,
+        "gradient_clip": 1.0,
+        "cpu_threads": 2,
+        "generation_tokens": 120,
+        "generation_temperature": 0.8,
+        "generation_top_k": 10,
+        "d_model": 96,
+        "num_heads": 4,
+        "num_layers": 2
+    },
+    "parameter_count": 240480,
+    "best_checkpoint_step": 1500,
+    "best_validation_loss": 2.2368738651275635,
+    "best_validation_perplexity": 9.364012318339794,
+    "training_seconds": 209.79463939997368,
+    "total_script_seconds": 215.34252989996457,
+    "dataset": {
+        "name": "Folger Shakespeare Library Hamlet",
+        "training_characters": 158034,
+        "validation_characters": 17558,
+        "vocabulary_size": 77,
+        "split": "Chronological 90/10 split"
+    },
+    "checkpoint_path": "D:\\AI-Projects\\transformer-pytorch-implementation\\checkpoints\\final_model\\B2_large_embedding_best.pt",
+    "metrics_path": "D:\\AI-Projects\\transformer-pytorch-implementation\\experiments\\results\\final_model\\B2_large_embedding_metrics.json",
+    "sample_path": "D:\\AI-Projects\\transformer-pytorch-implementation\\experiments\\results\\final_model\\B2_large_embedding_sample.txt"
+}

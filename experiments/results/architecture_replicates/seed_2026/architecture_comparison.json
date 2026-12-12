@@ -1,0 +1,86 @@
+[
+    {
+        "experiment": "baseline",
+        "embedding_dimension": 64,
+        "attention_heads": 4,
+        "transformer_layers": 2,
+        "parameters": 111168,
+        "training_seconds": 135.8955306999851,
+        "validation_loss": 2.505205452442169,
+        "perplexity": 12.246074693313725,
+        "throughput_chars_per_second": 8477.099975739866,
+        "best_checkpoint_step": 750
+    },
+    {
+        "experiment": "A1_fewer_heads",
+        "embedding_dimension": 64,
+        "attention_heads": 2,
+        "transformer_layers": 2,
+        "parameters": 111168,
+        "training_seconds": 103.2703557999921,
+        "validation_loss": 2.5131534337997437,
+        "perplexity": 12.343794088230222,
+        "throughput_chars_per_second": 11155.185736273876,
+        "best_checkpoint_step": 750
+    },
+    {
+        "experiment": "A2_more_heads",
+        "embedding_dimension": 64,
+        "attention_heads": 8,
+        "transformer_layers": 2,
+        "parameters": 111168,
+        "training_seconds": 130.08842189999996,
+        "validation_loss": 2.505028262734413,
+        "perplexity": 12.243905007146363,
+        "throughput_chars_per_second": 8855.515219375571,
+        "best_checkpoint_step": 750
+    },
+    {
+        "experiment": "B1_small_embedding",
+        "embedding_dimension": 32,
+        "attention_heads": 4,
+        "transformer_layers": 2,
+        "parameters": 31008,
+        "training_seconds": 68.70100040000398,
+        "validation_loss": 2.666435420513153,
+        "perplexity": 14.388588404683839,
+        "throughput_chars_per_second": 16768.31477405871,
+        "best_checkpoint_step": 750
+    },
+    {
+        "experiment": "B2_large_embedding",
+        "embedding_dimension": 96,
+        "attention_heads": 4,
+        "transformer_layers": 2,
+        "parameters": 240480,
+        "training_seconds": 119.8657807999989,
+        "validation_loss": 2.4336562007665634,
+        "perplexity": 11.40048844763748,
+        "throughput_chars_per_second": 9610.749559310512,
+        "best_checkpoint_step": 750
+    },
+    {
+        "experiment": "C1_shallow",
+        "embedding_dimension": 64,
+        "attention_heads": 4,
+        "transformer_layers": 1,
+        "parameters": 61184,
+        "training_seconds": 46.55616989999544,
+        "validation_loss": 2.53139927983284,
+        "perplexity": 12.57108430015339,
+        "throughput_chars_per_second": 24744.303547189196,
+        "best_checkpoint_step": 750
+    },
+    {
+        "experiment": "C2_deep",
+        "embedding_dimension": 64,
+        "attention_heads": 4,
+        "transformer_layers": 3,
+        "parameters": 161152,
+        "training_seconds": 133.19077939999988,
+        "validation_loss": 2.4807480573654175,
+        "perplexity": 11.950200510587557,
+        "throughput_chars_per_second": 8649.24738175983,
+        "best_checkpoint_step": 750
+    }
+]

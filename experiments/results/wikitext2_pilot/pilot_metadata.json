@@ -1,0 +1,42 @@
+{
+    "experiment": "wikitext2_B2_pilot",
+    "dataset": "WikiText-2 raw",
+    "training_steps": 500,
+    "seed": 42,
+    "model_config": {
+        "vocab_size": 1014,
+        "d_model": 96,
+        "num_heads": 4,
+        "num_layers": 2,
+        "block_size": 96,
+        "dropout": 0.1
+    },
+    "parameter_count": 330432,
+    "training_config": {
+        "seed": 42,
+        "block_size": 96,
+        "batch_size": 16,
+        "dropout": 0.1,
+        "learning_rate": 0.0003,
+        "weight_decay": 0.01,
+        "max_steps": 500,
+        "eval_interval": 100,
+        "eval_iters": 16,
+        "gradient_clip": 1.0,
+        "cpu_threads": 2,
+        "generation_tokens": 120,
+        "generation_temperature": 0.8,
+        "generation_top_k": 10,
+        "d_model": 96,
+        "num_heads": 4,
+        "num_layers": 2
+    },
+    "best_checkpoint_step": 500,
+    "best_validation_loss": 2.495092734694481,
+    "best_validation_perplexity": 12.122857675967257,
+    "training_seconds": 156.24859030000516,
+    "script_elapsed_seconds": 164.07769749998988,
+    "checkpoint": "D:\\AI-Projects\\transformer-pytorch-implementation\\checkpoints\\wikitext2_pilot\\wikitext2_B2_pilot_best.pt",
+    "generation_samples": "D:\\AI-Projects\\transformer-pytorch-implementation\\experiments\\results\\wikitext2_pilot\\wikitext_generation_samples.json",
+    "purpose": "Pilot training to assess CPU performance and language-model learning on WikiText-2."
+}
