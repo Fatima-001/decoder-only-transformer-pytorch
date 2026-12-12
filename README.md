@@ -1,4 +1,4 @@
-# MiniGPT: Decoder-Only Transformer from Scratch
+# Decoder-Only Transformer in PyTorch: Architecture and Tokenization Experiments
 
 A compact research implementation of a decoder-only Transformer language model built with PyTorch. The project focuses on implementing causal self-attention and studying how model dimensions, attention-head count, and depth affect next-token prediction, model size, and training cost.
 
