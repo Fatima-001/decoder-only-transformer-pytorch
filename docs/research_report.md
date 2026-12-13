@@ -105,13 +105,18 @@ The main outcome is a reproducible educational research implementation with docu
 
 ## 8. Reproducibility records
 
-Key artifacts recorded during development include:
+The repository includes the following experimental records:
 
-- `experiments/results/architecture_replicates/multi_seed_comparison.csv` and `.json`
+- `experiments/results/architecture_replicates/multi_seed_comparison.csv`
+- `experiments/results/architecture_replicates/multi_seed_comparison.json`
 - `experiments/results/extended_model_5000/`
 - `experiments/results/wikitext2_extended_5000/`
 - `experiments/results/wikitext2_bpe_5000/`
-- `experiments/results/wikitext2_extended_5000/heldout_evaluation.json` and `.txt`
-- `checkpoints/` (local only; not intended for Git commits)
 
-Before publishing, confirm these paths exist in the final checkout and ensure only the intended CSV/JSON/text metrics and samples are tracked. Checkpoint files and datasets should remain excluded.
+The WikiText-2 held-out evaluation is available as
+`experiments/results/wikitext2_extended_5000/heldout_evaluation.json`.
+
+Model checkpoints, raw datasets, processed tensors, and generated
+`.txt` samples under `experiments/results/` are excluded from Git.
+They remain local development artifacts. The corresponding selected
+JSON and CSV experimental records are included in the repository.

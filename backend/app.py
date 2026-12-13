@@ -36,16 +36,18 @@ from models.transformer import DecoderOnlyTransformer
 ROOT = Path(__file__).resolve().parents[1]
 
 DEFAULT_CHECKPOINT = (
-    ROOT / "checkpoints" / "baseline_1500_best.pt"
+    ROOT / "checkpoints" / "wikitext2_extended_5000"
+    / "wikitext2_B2_extended_5000_best.pt"
 )
 
 DEFAULT_TOKENIZER = (
-    ROOT / "data" / "processed" / "tokenizer.json"
+    ROOT / "data" / "wikitext2" / "processed"
+    / "tokenizer.json"
 )
 
 DEFAULT_METRICS = (
-    ROOT / "experiments" / "results"
-    / "baseline_1500_fixed_eval_metrics.json"
+    ROOT / "experiments" / "results" / "wikitext2_extended_5000"
+    / "wikitext2_B2_extended_5000_metrics.json"
 )
 
 
